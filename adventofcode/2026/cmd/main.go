@@ -7,6 +7,7 @@ import (
 
 	"mstruebing/aoc2026/days"
 	_ "mstruebing/aoc2026/days/day01"
+	_ "mstruebing/aoc2026/days/day02"
 )
 
 func main() {
