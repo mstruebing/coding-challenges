@@ -14,7 +14,7 @@ func solve1(input string) string {
 	idMap := createMap(input)
 	result := 1
 
-	for i := 0; i < 3; i++ {
+	for range 3 {
 		key := getHighestKey(idMap)
 		result = result * key
 		delete(idMap, key)
@@ -27,7 +27,7 @@ func solve2(input string) string {
 	idMap := createMap(input)
 	result := 1
 
-	for i := 0; i < 3; i++ {
+	for range 3 {
 		key := getLowestKey(idMap)
 		result = result * key
 		delete(idMap, key)
@@ -38,9 +38,9 @@ func solve2(input string) string {
 
 func createMap(input string) map[int]int {
 	idMap := map[int]int{}
-	ids := strings.Split(input, "\n")
+	ids := strings.SplitSeq(input, "\n")
 
-	for _, id := range ids {
+	for id := range ids {
 		numId, _ := strconv.Atoi(id)
 		idMap[numId] += 1
 	}
