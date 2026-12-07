@@ -10,6 +10,7 @@ import (
 	_ "mstruebing/aoc2026/days/day02"
 	_ "mstruebing/aoc2026/days/day03"
 	_ "mstruebing/aoc2026/days/day05"
+	_ "mstruebing/aoc2026/days/day07"
 )
 
 func main() {
